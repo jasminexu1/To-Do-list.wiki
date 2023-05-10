@@ -41,7 +41,7 @@ If you have Ventura, open up the terminal and enter the command below:
 
 as screenshot below, drag the app to the terminal to auto-complete the file.path, then hit enter to execute the command.
 
-![image](uploads/1b91b6c63afcb0c9f2ac65eecb5378b3/image.png)
+<img width="920" alt="image (1)" src="https://github.com/jasminexu1/To-Do-list/assets/84045147/a686cb1c-cce0-441c-a17a-b48665dcb797">
 
 If you have previous versions of MacOS, consider updating to the latest System.
 
