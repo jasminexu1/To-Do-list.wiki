@@ -1,12 +1,12 @@
 Welcome to the To-Do-list wiki!
 
-## Fall 2022 CS346 Project [(Version 4.4.0)](Sprint-4-Release(LATEST-VERSION))
+## To-Do List [(Version 4.4.0)](Sprint-4-Release(LATEST-VERSION))
 
 Tisk: A to-do list application for Windows, MacOS, Linux systems.
 
-![image](/uploads/a77e2e47655842c99f2541fe72c03555/image.png)
+<img width="1411" alt="image" src="https://github.com/jasminexu1/To-Do-list/assets/84045147/8eca6d06-9f4f-41dd-b04d-6dda6906c310">
 
-Team: Mahan Sharifi, Trevor Sun, Jasmine Xu, Shawn Sun (Team 202)
+(Team 202)
 
 Tech Stack: <span dir="">Kotlin, Jetpack Compose, AWS Lambda, AWS API Gateway, AWS Incognito</span>
 
@@ -102,11 +102,3 @@ GSON
 Native Parameter Store Access
 
 * Used to detect current desktop mode (Night/light theme)
-
-## Releases
-
-* [Sprint 1 Release](Sprint%201%20Release)
-* [Sprint 2 Release](Sprint%202%20Release)
-* [Sprint 3 Release 1](Sprint%203%20Release1)
-* [Sprint 3 Release 2](Sprint-3-Release2(LATEST-VERSION))
-* [Sprint 4 Release(LATEST VERSION)](Sprint-4-Release(LATEST-VERSION))
